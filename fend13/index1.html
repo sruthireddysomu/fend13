@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Script Inclusion Demo</title>
+</head>
+<body>
+
+  <!-- Inline Script -->
+  <button onclick="alert('Welcome to JavaScript - Inline Script')">Click Inline</button>
+
+  <!-- Internal Script -->
+  <script>
+    console.log("Welcome to JavaScript - Internal Script");
+    document.body.insertAdjacentHTML('beforeend', '<p>Internal Script Executed</p>');
+  </script>
+
+  <!-- External Script -->
+  <script src="external.js"></script>
+
+</body>
+</html>
